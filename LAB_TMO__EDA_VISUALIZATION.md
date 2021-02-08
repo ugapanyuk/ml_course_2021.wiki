@@ -19,9 +19,9 @@
 
 ### Задание:
 
-* Выбрать набор данных (датасет). Вы можете найти список свободно распространяемых датасетов [здесь.](https://github.com/ugapanyuk/ml_course_2020/wiki/DSLIST) 
+* Выбрать набор данных (датасет). Вы можете найти список свободно распространяемых датасетов [здесь.](https://github.com/ugapanyuk/ml_course_2021/wiki/DSLIST) 
 * Для первой лабораторной работы рекомендуется использовать датасет без пропусков в данных, например из [Scikit-learn.](https://scikit-learn.org/stable/datasets/toy_dataset.html)
-* Пример преобразования датасетов Scikit-learn в Pandas Dataframe можно посмотреть [здесь.](https://github.com/ugapanyuk/ml_course_2020/blob/master/ds/sklearn_datasets.ipynb)
+* Пример преобразования датасетов Scikit-learn в Pandas Dataframe можно посмотреть [здесь.](https://github.com/ugapanyuk/ml_course_2021/blob/master/ds/sklearn_datasets.ipynb)
 
 Для лабораторных работ не рекомендуется выбирать датасеты большого размера.
 
@@ -33,8 +33,8 @@
 
 * Сформировать отчет и разместить его в своем репозитории на github.
 
-Средства и способы визуализации данных можно посмотреть [здесь.](https://github.com/ugapanyuk/ml_course_2020/wiki/VISUAL)
+Средства и способы визуализации данных можно посмотреть [здесь.](https://github.com/ugapanyuk/ml_course_2021/wiki/VISUAL)
 
-В качестве опорного примера для выполнения лабораторной работы можно использовать [пример.](https://github.com/ugapanyuk/ml_course/blob/master/labs/eda_visualization.ipynb) 
+В качестве опорного примера для выполнения лабораторной работы можно использовать [пример.](https://github.com/ugapanyuk/ml_course_2021/blob/master/labs/eda_visualization.ipynb) 
 
 Дополнительно примеры решения задач, содержащие визуализацию, можно посмотреть в репозитории курса mlcourse.ai - https://github.com/Yorko/mlcourse.ai/wiki/Individual-projects-and-tutorials-(in-Russian)  
