@@ -35,6 +35,6 @@
 
 Средства и способы визуализации данных можно посмотреть [здесь.](https://github.com/ugapanyuk/ml_course_2021/wiki/VISUAL)
 
-В качестве опорного примера для выполнения лабораторной работы можно использовать [пример.](https://github.com/ugapanyuk/ml_course_2021/blob/master/labs/eda_visualization.ipynb) 
+В качестве опорного примера для выполнения лабораторной работы можно использовать [пример.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/eda/eda_visualization.ipynb) 
 
 Дополнительно примеры решения задач, содержащие визуализацию, можно посмотреть в репозитории курса mlcourse.ai - https://github.com/Yorko/mlcourse.ai/wiki/Individual-projects-and-tutorials-(in-Russian)  
