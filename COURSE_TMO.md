@@ -7,12 +7,12 @@
 ### Конспекты лекций:
 
 1. Вводная лекция:
-    * [Структура курса.](https://github.com/ugapanyuk/ml_course_2021/blob/main/pres/tmo_about.pdf) 
+    * [Структура курса.](https://github.com/ugapanyuk/ml_course_2021/blob/main/tmo/pres/tmo_intro.pdf) 
     * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE) 
     * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/VISUAL)
     * [Пример разведочного анализа данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/eda/eda_visualization.ipynb)
 
-1. [Методологии и основные задачи анализа данных и машинного обучения.](https://github.com/ugapanyuk/ml_course_2020/blob/main/pres/ml_methodology_base.pdf)
+1. [Методологии и основные задачи анализа данных и машинного обучения.](https://github.com/ugapanyuk/ml_course_2021/blob/main/tmo/pres/ml_methodology_2021.pdf)
 
 
 ## Лабораторные работы:
