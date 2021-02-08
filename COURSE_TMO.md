@@ -6,7 +6,13 @@
 
 ### Конспекты лекций:
 
-1. [Структура курса.](https://github.com/ugapanyuk/ml_course_2021/blob/master/pres/tmo_lect_1.pdf) 
+1. Вводная лекция:
+    * [Структура курса.](https://github.com/ugapanyuk/ml_course_2021/blob/main/pres/tmo_about.pdf) 
+    * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE) 
+    * [Пример разведочного анализа данных.](https://github.com/ugapanyuk/ml_course_2021/blob/main/labs/eda_visualization.ipynb)
+
+
+
 
 ## Лабораторные работы:
 
@@ -19,5 +25,5 @@
 ## Материалы к экзамену:
 
 ## Полезные ссылки:
-1. [Используемое программное обеспечение](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE)
-1. [Карта методов scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
+1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE)
+1. [Карта методов scikit-learn.](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
