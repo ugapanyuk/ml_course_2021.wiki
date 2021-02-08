@@ -15,6 +15,6 @@
 ## Требования к распределенному экзамену:
 
 ## Полезные ссылки:
-1. [Используемое программное обеспечение](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE)
-1. [Карта методов scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
+1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE)
+1. [Карта методов scikit-learn.](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
 
