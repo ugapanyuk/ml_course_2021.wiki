@@ -22,3 +22,5 @@
 Для больших проектов используют технику, которая комбинирует классы и функции Питона и код в ноутбуках:
 https://blog.godatadriven.com/write-less-terrible-notebook-code 
 
+Библиотека cookiecutter позволяет создавать шаблоны проектов, предназначенных для анализа данных:
+https://drivendata.github.io/cookiecutter-data-science/
