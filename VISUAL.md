@@ -11,3 +11,6 @@
 * [graphviz](https://graphviz.readthedocs.io/en/stable/)
 * [bokeh](https://docs.bokeh.org/en/latest/)
 * [altair](https://altair-viz.github.io/)
+
+## Библиотека для создания [дашбордов](https://en.wikipedia.org/wiki/Dashboard_(business))
+ * [Dash](https://dash.plotly.com/)
