@@ -21,7 +21,7 @@
 
 * Выбрать набор данных (датасет). Вы можете найти список свободно распространяемых датасетов [здесь.](https://github.com/ugapanyuk/ml_course_2021/wiki/DSLIST) 
 * Для первой лабораторной работы рекомендуется использовать датасет без пропусков в данных, например из [Scikit-learn.](https://scikit-learn.org/stable/datasets/toy_dataset.html)
-* Пример преобразования датасетов Scikit-learn в Pandas Dataframe можно посмотреть [здесь.](https://github.com/ugapanyuk/ml_course_2021/blob/master/ds/sklearn_datasets.ipynb)
+* Пример преобразования датасетов Scikit-learn в Pandas Dataframe можно посмотреть [здесь.](https://github.com/ugapanyuk/ml_course_2021/blob/main/common/notebooks/ds/sklearn_datasets.ipynb)
 
 Для лабораторных работ не рекомендуется выбирать датасеты большого размера.
 
