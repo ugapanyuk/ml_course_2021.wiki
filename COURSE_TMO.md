@@ -11,7 +11,7 @@
     * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE) 
     * [Пример разведочного анализа данных.](https://github.com/ugapanyuk/ml_course_2021/blob/main/labs/eda_visualization.ipynb)
 
-
+1. [Методологии и основные задачи анализа данных и машинного обучения.](https://github.com/ugapanyuk/ml_course_2020/blob/main/pres/ml_methodology_base.pdf)
 
 
 ## Лабораторные работы:
