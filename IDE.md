@@ -3,15 +3,23 @@
 ## Дистрибутив для локальной установки
 * [Anaconda](https://www.anaconda.com/distribution/)
 
-## Рекомендуемые инструментальные средства
+Включает следующие проекты:
 
-Рекомендуется использовать средства на основе ноутбуков:
+* [Jupyter notebook](https://jupyter.org)
+    * [Расширения Jupyter notebook](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231)
+    * [Список расширений](https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/)
+    * [Создание слайдов](https://medium.com/@mjspeck/presenting-code-using-jupyter-notebook-slides-a8a3c3b59d67)
+    * [Библиотека RISE](https://rise.readthedocs.io/en/stable/)
+
+* [Jupyterlab](https://github.com/jupyterlab/jupyterlab)
+    * [Расширения Jupyterlab](https://jupyterlab.readthedocs.io/en/stable/user/extensions.html)
+    * [Список расширений](https://github.com/mauhai/awesome-jupyterlab)
+
+## Облачные средства на основе ноутбуков:
 
 * https://colab.research.google.com (облачный сервис от Google)
 * https://datalore.io (облачный сервис от JetBrains)
 * https://notebooks.azure.com (облачный сервис от Microsoft, есть поддержа Python, R, F#)
-* https://github.com/jupyterlab/jupyterlab (локальная установка)
-* https://jupyter.org (локальная установка)
 
 Также возможно использование традиционных IDE для языка Питон, например, PyCharm или Spyder, но использование среды на основе ноутбуков предпочтительнее. [Список IDE для Питона.](https://tproger.ru/translations/python-ide)
 
