@@ -2,7 +2,7 @@
 
 ## Лекции:
 
-#### Видеотрансляции лекций планируется публиковать на youtube.
+#### Видеотрансляции лекций планируется публиковать на youtube - https://www.youtube.com/playlist?list=PL9vFTJYocFHqnXejx0hpRKxVEH0fny6Ls 
 
 ### Конспекты лекций:
 
