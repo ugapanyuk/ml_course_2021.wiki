@@ -11,6 +11,8 @@
     * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE) 
     * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/VISUAL)
 
+1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_ml_ai_2021.pdf)
+
 ## Лабораторные работы:
 
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__DATA_STORY)
