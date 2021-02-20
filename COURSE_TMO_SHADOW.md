@@ -1,0 +1,30 @@
+# Репозиторий курса "Технологии машинного обучения", бакалавриат, 6 семестр.
+
+## Лекции:
+
+#### Видеотрансляции лекций планируется публиковать на youtube - https://www.youtube.com/playlist?list=PL9vFTJYocFHoRvWr-jiC9r3i9jayLzvPg 
+
+### Конспекты лекций:
+
+1. Вводная лекция:
+    * [Структура курса.](https://github.com/ugapanyuk/ml_course_2021/blob/main/tmo/pres/tmo_intro.pdf) 
+    * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE) 
+    * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/VISUAL)
+    * [Пример разведочного анализа данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/eda/eda_visualization.ipynb)
+
+1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/ml_course_2021/blob/main/tmo/pres/tmo_ml_ai_2021.pdf)
+
+
+## Лабораторные работы:
+
+1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO__EDA_VISUALIZATION)
+
+## Курсовой проект:
+
+## Рубежные контроли:
+
+## Материалы к экзамену:
+
+## Полезные ссылки:
+1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE)
+1. [Карта методов scikit-learn.](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
