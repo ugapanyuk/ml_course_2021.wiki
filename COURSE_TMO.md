@@ -14,6 +14,9 @@
 
 1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/ml_course_2021/blob/main/tmo/pres/tmo_ml_ai_2021.pdf)
 
+1. [Библиотеки обработки данных для языка Python.](https://github.com/ugapanyuk/ml_course_2021/blob/main/common/pres/data_libs_lect_2021.pdf)
+
+
 
 ## Лабораторные работы:
 
