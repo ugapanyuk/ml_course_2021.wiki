@@ -18,7 +18,7 @@
 1. Лекции 4-6. Методы работы с признаками:
 
     - [Методы работы с признаками, презентация.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_features.pdf)
-    - [Кодирование категориальных признаков](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/categorical.ipynb)
+    - [Кодирование категориальных признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/categorical.ipynb)
 
 
 ## Лабораторные работы:
