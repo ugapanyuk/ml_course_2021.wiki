@@ -16,11 +16,13 @@
 
 1. [Библиотеки обработки данных для языка Python.](https://github.com/ugapanyuk/ml_course_2021/blob/main/common/pres/data_libs_lect_2021.pdf)
 
-
+1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/missing/handling_missing_norm.ipynb)
 
 ## Лабораторные работы:
 
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO__EDA_VISUALIZATION)
+
+1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO_MISSING)
 
 ## Курсовой проект:
 
