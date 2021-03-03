@@ -11,18 +11,14 @@
     * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE) 
     * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/VISUAL)
     * [Пример разведочного анализа данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/eda/eda_visualization.ipynb)
-
 1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/ml_course_2021/blob/main/tmo/pres/tmo_ml_ai_2021.pdf)
-
 1. [Библиотеки обработки данных для языка Python.](https://github.com/ugapanyuk/ml_course_2021/blob/main/common/pres/data_libs_lect_2021.pdf)
-
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/missing/handling_missing_norm.ipynb)
 
 ## Лабораторные работы:
 
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO__EDA_VISUALIZATION)
-
-1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO_MISSING)
+1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO__MISSING)
 
 ## Курсовой проект:
 
