@@ -16,6 +16,9 @@
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/missing/handling_missing_norm.ipynb)
 1. [Библиотеки Numpy, Pandas и другие:
     - [Numpy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/pandas/numpy_tutorial.ipynb)
+    - [SciPy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/pandas/scipy_tutorial.ipynb)
+    - [Pandas](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/pandas/pandas_tutorial.ipynb)
+    - [PandaSQL](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/pandas/pandasql_tutorial.ipynb)
 
 ## Лабораторные работы:
 
