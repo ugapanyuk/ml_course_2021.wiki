@@ -14,7 +14,7 @@
 1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/ml_course_2021/blob/main/tmo/pres/tmo_ml_ai_2021.pdf)
 1. [Библиотеки обработки данных для языка Python.](https://github.com/ugapanyuk/ml_course_2021/blob/main/common/pres/data_libs_lect_2021.pdf)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/missing/handling_missing_norm.ipynb)
-1. [Библиотеки Numpy, Pandas и другие:
+1. Библиотеки Numpy, Pandas и другие:
     - [Numpy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/pandas/numpy_tutorial.ipynb)
     - [SciPy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/pandas/scipy_tutorial.ipynb)
     - [Pandas](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/pandas/pandas_tutorial.ipynb)
