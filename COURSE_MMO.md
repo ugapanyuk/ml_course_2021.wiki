@@ -17,6 +17,9 @@
     - [Кодирование категориальных признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/categorical.ipynb)
     - [Устранение пропусков в данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/missing.ipynb)
     - [Нормализация числовых признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/normalization.ipynb)
+    - [Масштабирование признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/scaling.ipynb)
+    - [Обработка выбросов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/outliers.ipynb)
+
 
 ## Лабораторные работы:
 
