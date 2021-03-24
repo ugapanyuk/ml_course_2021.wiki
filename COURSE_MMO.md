@@ -12,14 +12,14 @@
     * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/VISUAL)
 1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_ml_ai_2021.pdf)
 1. [Библиотеки обработки данных для языка Python.](https://github.com/ugapanyuk/ml_course_2021/blob/main/common/pres/data_libs_lect_2021.pdf)
-1. Лекции 4-6. Методы работы с признаками:
+1. Лекции 4-7. Методы работы с признаками:
     - [Методы работы с признаками, презентация.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_features.pdf)
     - [Кодирование категориальных признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/categorical.ipynb)
     - [Устранение пропусков в данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/missing.ipynb)
     - [Нормализация числовых признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/normalization.ipynb)
     - [Масштабирование признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/scaling.ipynb)
     - [Обработка выбросов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/outliers.ipynb)
-
+    - [Отбор признаков (Feature selection)](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/selection.ipynb)
 
 ## Лабораторные работы:
 
