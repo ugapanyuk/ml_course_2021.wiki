@@ -19,14 +19,14 @@
     - [Нормализация числовых признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/normalization.ipynb)
     - [Масштабирование признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/scaling.ipynb)
     - [Обработка выбросов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/outliers.ipynb)
-    - [Отбор признаков (Feature selection)](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/selection.ipynb)
-    - [Особенности формирования признаков для данных различных типов](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/features_datatypes.ipynb)
+    - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/selection.ipynb)
+    - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/features_datatypes.ipynb)
 
 ## Лабораторные работы:
 
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__DATA_STORY)
-1. [Обработка признаков.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__FEATURES)
-
+1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__FEATURES)
+1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__FEATURES_2)
 
 ## Домашнее задание:
 
