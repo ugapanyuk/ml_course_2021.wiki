@@ -22,6 +22,8 @@
     - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/selection.ipynb)
     - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/features_datatypes.ipynb)
 
+1. [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/imbalanced/imbalanced.ipynb)
+
 ## Лабораторные работы:
 
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__DATA_STORY)
