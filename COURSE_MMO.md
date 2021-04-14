@@ -23,6 +23,7 @@
     - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/features/features_datatypes.ipynb)
 
 1. [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/imbalanced/imbalanced.ipynb)
+1. [Оптимизация гиперпараметров и автоматическое машинное обучение](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_automl.pdf)
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/recom/recom.ipynb)
 
 
@@ -31,8 +32,10 @@
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__DATA_STORY)
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__FEATURES_2)
+1. [Создание рекомендательной модели.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__RECOM)
 
 ## Домашнее задание:
+1. [Вариант 1. Решение задачи обучения с учителем.](https://github.com/ugapanyuk/ml_course_2021/wiki/DZ_MMO__SUPERVISED)
 
 ## Рубежные контроли:
 
