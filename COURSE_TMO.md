@@ -33,8 +33,11 @@
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO__EDA_VISUALIZATION)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO__MISSING)
 1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO__KNN)
+1. [Линейные модели, SVM и деревья решений.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO_TREES)
+1. [Ансамбли моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO_ENSEMBLES)
 
 ## Курсовой проект:
+- [Задание на курсовой проект.](https://github.com/ugapanyuk/ml_course_2021/wiki/TMO_KURS)
 
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2021/wiki/TMO_RK_1)
