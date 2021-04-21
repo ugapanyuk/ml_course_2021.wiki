@@ -25,6 +25,7 @@
 1. [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/imbalanced/imbalanced.ipynb)
 1. [Оптимизация гиперпараметров и автоматическое машинное обучение.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_automl.pdf)
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/recom/recom.ipynb)
+1. [Введение в обработку текстов и графов знаний.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_text_intro.pdf)
 
 
 ## Лабораторные работы:
