@@ -27,6 +27,9 @@
 1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/trees/trees.ipynb)
 1. [Ансамбли моделей машинного обучения. Часть 1.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/ensembles/ensembles_part_1.ipynb)
 1. [Ансамбли моделей машинного обучения. Часть 2. AutoML.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/ensembles/ensembles_part_2.ipynb)
+1. Создание веб-приложений для демонстрации моделей машинного обучения.
+1. Методы кластеризации и снижения размерности.
+1. Введение в рекомендательные системы с использованием методов машинного обучения.
 
 ## Лабораторные работы:
 
@@ -35,7 +38,7 @@
 1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO__KNN)
 1. [Линейные модели, SVM и деревья решений.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO_TREES)
 1. [Ансамбли моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO_ENSEMBLES)
-1. (Условия будут опубликованы позднее).
+1. Создание веб-приложения для демонстрации моделей машинного обучения.
 
 ## Курсовой проект:
 - [Задание на курсовой проект.](https://github.com/ugapanyuk/ml_course_2021/wiki/TMO_KURS)
