@@ -42,7 +42,7 @@
 
 ## Курсовой проект:
 - [Задание на курсовой проект.](https://github.com/ugapanyuk/ml_course_2021/wiki/TMO_KURS)
-- [Опорный пример для выполнения курсового проекта.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/projectexample/project_clas_regr.ipynb)
+- [Опорный пример для выполнения курсового проекта.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/ml_project_example/project_classification_regression.ipynb)
 
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2021/wiki/TMO_RK_1)
