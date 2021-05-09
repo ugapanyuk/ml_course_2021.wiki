@@ -43,3 +43,9 @@
 1. https://www.kaggle.com/rhuebner/human-resources-data-set
 1. https://www.kaggle.com/arindam235/startup-investments-crunchbase
 1. https://www.kaggle.com/fmejia21/trump-impeachment-polls
+1. https://www.kaggle.com/oreojam/formula-e-world-championship-race-results
+1. https://www.kaggle.com/atmcfarland/historical-us-president-physical-data-more
+1. https://www.kaggle.com/ajaypalsinghlo/world-happiness-report-2021
+1. https://www.kaggle.com/radmirzosimov/telecom-users-dataset
+1. https://www.kaggle.com/prachi13/customer-analytics
+
