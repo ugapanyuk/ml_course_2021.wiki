@@ -48,4 +48,10 @@
 1. https://www.kaggle.com/ajaypalsinghlo/world-happiness-report-2021
 1. https://www.kaggle.com/radmirzosimov/telecom-users-dataset
 1. https://www.kaggle.com/prachi13/customer-analytics
-
+1. https://www.kaggle.com/brsdincer/star-type-classification
+1. https://www.kaggle.com/fedesoriano/company-bankruptcy-prediction
+1. https://www.kaggle.com/roysouravcu/forbes-billionaires-of-2021
+1. https://www.kaggle.com/dhruvildave/currency-exchange-rates
+1. https://www.kaggle.com/paytonfisher/sp-500-companies-with-financial-information
+1. https://www.kaggle.com/kmldas/loan-default-prediction
+1. https://www.kaggle.com/rashikrahmanpritom/disney-movies-19372016-total-gross
