@@ -42,7 +42,7 @@
 1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO__KNN)
 1. [Линейные модели, SVM и деревья решений.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO_TREES)
 1. [Ансамбли моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO_ENSEMBLES)
-1. Создание веб-приложения для демонстрации моделей машинного обучения.
+1. [Создание веб-приложения для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_TMO_WEB)
 
 ## Курсовой проект:
 - [Задание на курсовой проект.](https://github.com/ugapanyuk/ml_course_2021/wiki/TMO_KURS)
@@ -50,6 +50,7 @@
 
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2021/wiki/TMO_RK_1)
+1. [Задания для РК №2.](https://github.com/ugapanyuk/ml_course_2021/wiki/TMO_RK_2)
 
 ## Материалы к экзамену:
 
