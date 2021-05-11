@@ -26,7 +26,7 @@
 1. [Оптимизация гиперпараметров и автоматическое машинное обучение.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_automl.pdf)
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/recom/recom.ipynb)
 1. [Введение в обработку текстов и графов знаний.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_text_intro.pdf)
-1. [Методы предобработки и векторизации текстов](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_text_pre_vect.pdf)
+1. [Методы предобработки и векторизации текстов.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_text_pre_vect.pdf)
     - [Примеры предобработки текста.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/text/preprocess.ipynb)
     - [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/text/bag_of_words.ipynb)
     - [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/text/embeddings.ipynb)
@@ -38,8 +38,8 @@
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__FEATURES_2)
 1. [Создание рекомендательной модели.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__RECOM)
-1. [Предобработка текста](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_PRE)
-1. [Классификация текста](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_CLAS)
+1. [Предобработка текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_PRE)
+1. [Классификация текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_CLAS)
 
 ## Домашнее задание:
 1. [Вариант 1. Решение задачи обучения с учителем.](https://github.com/ugapanyuk/ml_course_2021/wiki/DZ_MMO__SUPERVISED)
