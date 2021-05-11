@@ -16,4 +16,5 @@
 1. Способ 1. На основе CountVectorizer или TfidfVectorizer.
 1. Способ 2. На основе моделей word2vec или Glove или fastText.
 1. Сравните качество полученных моделей.
+
 Для поиска наборов данных в поисковой системе можно использовать ключевые слова "datasets for text classification".
