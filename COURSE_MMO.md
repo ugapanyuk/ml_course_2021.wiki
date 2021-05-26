@@ -30,7 +30,8 @@
     - [Примеры предобработки текста.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/text/preprocess.ipynb)
     - [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/text/bag_of_words.ipynb)
     - [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/text/embeddings.ipynb)
-
+1. [Векторные представления предложения и контекстно-зависимые модели слова.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/bert.pdf)
+1. [Гибридные интеллектуальные информационные системы, сложные графы и графы знаний.](https://github.com/ugapanyuk/ml_course_2021/blob/main/mmo/pres/mmo_hiis.pdf)
 
 ## Лабораторные работы:
 
