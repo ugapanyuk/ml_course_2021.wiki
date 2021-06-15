@@ -53,6 +53,7 @@
 1. [Задания для РК №2.](https://github.com/ugapanyuk/ml_course_2021/wiki/TMO_RK_2)
 
 ## Материалы к экзамену:
+1. [Вопросы и задачи к экзамену](https://github.com/ugapanyuk/ml_course_2021/wiki/EXAM_TMO_QUESTIONS_2021)
 
 ## Полезные ссылки:
 1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2021/wiki/IDE)
