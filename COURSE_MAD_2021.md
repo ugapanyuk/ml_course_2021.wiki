@@ -18,11 +18,6 @@
 1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/trees/trees.ipynb)
 1. [Ансамбли моделей машинного обучения. Часть 1.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/ensembles/ensembles_part_1.ipynb)
 1. [Ансамбли моделей машинного обучения. Часть 2. AutoML.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/ensembles/ensembles_part_2.ipynb)
-1. [Создание веб-приложений для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2021/blob/main/tmo/pres/web_libs_lect_2021.pdf)
-    - [Пример для фреймворка streamlit](https://github.com/ugapanyuk/ml_streamlit_example)
-    - [Пример для фреймворка gradio](https://github.com/ugapanyuk/ml_gradio_example)
-    - [Пример для фреймворка dash](https://github.com/ugapanyuk/ml_dash_example)
-
 1. [Обучение без учителя.](https://github.com/ugapanyuk/ml_course_2021/blob/main/tmo/pres/ml_methodology_2021.pdf) Методы [кластеризации](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/cluster/cluster.ipynb) и [снижения размерности.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/dims/dims.ipynb)
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2021/blob/main/common/notebooks/recom/recom.ipynb)
 
